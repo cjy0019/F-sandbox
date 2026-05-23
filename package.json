@@ -1,0 +1,14 @@
+{
+  "name": "f-sandbox",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev:ux-patterns": "pnpm --filter ux-patterns dev",
+    "build:ux-patterns": "pnpm --filter ux-patterns build",
+    "lint:ux-patterns": "pnpm --filter ux-patterns lint"
+  }
+}
